@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Virtual Board | Portafolio de Servicios</title>
+  <link rel="stylesheet" href="../css/services.css" />
+</head>
+<body>
+  <header class="vb-header">
+    <div class="vb-container">
+      <div class="vb-brand">
+        <div class="vb-mark" aria-hidden="true"></div>
+        <div>
+          <div class="vb-title">Virtual Board</div>
+          <div class="vb-subtitle">Paleta / abanico de servicios (por ejes)</div>
+        </div>
+      </div>
+
+      <div class="vb-controls">
+        <div class="segmented" role="tablist" aria-label="Plan">
+          <button class="segmented__btn is-active" data-plan="all" role="tab" aria-selected="true">Todos</button>
+          <button class="segmented__btn" data-plan="basic" role="tab" aria-selected="false">Básico</button>
+          <button class="segmented__btn" data-plan="senior" role="tab" aria-selected="false">Senior</button>
+        </div>
+
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="Buscar dolor, servicio o impacto…" />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="vb-container vb-main">
+    <section class="axes" id="axesBar" aria-label="Ejes de servicio">
+      <!-- chips ejes -->
+    </section>
+
+    <section class="grid" id="cardsGrid" aria-label="Servicios">
+      <!-- cards -->
+    </section>
+
+    <section class="note">
+      <div class="note__box">
+        <strong>Cómo leer este abanico:</strong>
+        cada tarjeta conecta <em>Dolor</em> → <em>Servicio</em> → <em>Plan</em> → <em>Impacto</em>, agrupado por eje.
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/services.js"></script>
+</body>
+</html>
