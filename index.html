@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VirtualBoard | Dirección externa para empresas en crecimiento</title>
+    <meta
+      name="description"
+      content="VirtualBoard convierte datos dispersos en criterio ejecutivo, foco operativo y crecimiento con control para empresas en expansión."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+    <header class="site-header" id="top">
+      <div class="container site-header__inner">
+        <a class="brand" href="#top" data-scroll aria-label="VirtualBoard">
+          <span class="brand__mark" aria-hidden="true">VB</span>
+          <span class="brand__text">VirtualBoard</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Abrir navegación"
+        >
+          <span class="nav-toggle__line" aria-hidden="true"></span>
+          <span class="nav-toggle__line" aria-hidden="true"></span>
+        </button>
+
+        <div class="site-nav" id="primary-nav">
+          <nav class="site-nav__links" aria-label="Primary navigation">
+            <a href="#services" data-scroll data-i18n="nav.services">Servicios</a>
+            <a href="#demo" data-scroll data-i18n="nav.demo">Demo</a>
+            <a href="#team" data-scroll data-i18n="nav.team">Equipo</a>
+            <a href="#chatbot" data-scroll data-i18n="nav.chatbot">Asistente</a>
+            <a href="#contact" data-scroll data-i18n="nav.contact">Contacto</a>
+          </nav>
+
+          <div class="site-nav__actions">
+            <div class="language-toggle" role="group" aria-label="Idioma">
+              <button class="language-toggle__button is-active" type="button" data-language="es" aria-pressed="true">ES</button>
+              <button class="language-toggle__button" type="button" data-language="en" aria-pressed="false">EN</button>
+            </div>
+
+            <a class="button button--primary button--compact" href="#contact" data-scroll data-i18n="nav.cta">
+              Agenda una conversación
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="section hero" aria-labelledby="hero-title">
+        <div class="container hero__grid">
+          <div class="hero__copy">
+            <p class="eyebrow" data-i18n="hero.eyebrow">Consultoría boutique para PyMEs en Nuevo León</p>
+            <h1 class="hero__title" id="hero-title" data-i18n-html="hero.title">
+              Una solución diseñada para el <span>segmento PyME</span>.
+            </h1>
+            <p class="hero__lead" data-i18n="hero.intro">
+              Virtual Board cierra la brecha entre la necesidad de asesoría estratégica de alto nivel y la capacidad presupuestal
+              real de las PyMEs en la región.
+            </p>
+
+            <div class="hero__actions">
+              <a class="button button--primary" href="#contact" data-scroll data-i18n="hero.ctaPrimary">Hablar con el equipo</a>
+              <a class="button button--secondary" href="#demo" data-scroll data-i18n="hero.ctaSecondary">Ver demo</a>
+            </div>
+
+            <div class="hero__signals">
+              <article class="signal-card">
+                <h2 class="signal-card__title" data-i18n="hero.cards.definition.title">¿Qué es Virtual Board?</h2>
+                <p class="signal-card__text" data-i18n="hero.cards.definition.text">
+                  Consultoría boutique especializada en estrategia, operaciones y finanzas para PyMEs en Nuevo León.
+                </p>
+              </article>
+
+              <article class="signal-card">
+                <h2 class="signal-card__title" data-i18n="hero.cards.differentiator.title">Diferenciador Clave</h2>
+                <p class="signal-card__text" data-i18n="hero.cards.differentiator.text">
+                  Acompañamiento "hands-on" y acceso a una red de expertos (Virtual Board) a un costo competitivo para el segmento
+                  PyME.
+                </p>
+              </article>
+
+              <article class="signal-card">
+                <h2 class="signal-card__title" data-i18n="hero.cards.mission.title">Misión y Visión</h2>
+                <p class="signal-card__text" data-i18n="hero.cards.mission.text">
+                  Crear valor compartido y garantizar la sostenibilidad del negocio mediante la profesionalización estratégica
+                  continua.
+                </p>
+              </article>
+
+              <div class="inset-panel hero__value">
+                <h2 class="hero__value-title" data-i18n="hero.value.title">Propuesta de Valor Central</h2>
+                <ul class="hero__value-list">
+                  <li data-i18n="hero.value.items.0">Expertos senior disponibles sin el costo de una firma global</li>
+                  <li data-i18n="hero.value.items.1">Metodologías probadas adaptadas a la realidad PyME</li>
+                  <li data-i18n="hero.value.items.2">Resultados medibles y acompañamiento continuo</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <aside class="control-room card" aria-label="Cómo trabaja Virtual Board" data-i18n-aria-label="hero.panel.ariaLabel">
+            <div class="control-room__header">
+              <p class="eyebrow eyebrow--compact" data-i18n="hero.panel.eyebrow">Cómo trabajamos</p>
+              <h2 class="section-title section-title--compact" data-i18n="hero.panel.title">
+                Un board externo que aterriza estrategia, operación y finanzas en decisiones semanales
+              </h2>
+              <p class="section-copy" data-i18n="hero.panel.text">
+                Combinamos acompañamiento hands-on, lectura ejecutiva y acceso a especialistas para profesionalizar la toma de
+                decisiones sin sobredimensionar la estructura.
+              </p>
+            </div>
+
+            <div class="control-room__stats">
+              <article class="mini-stat">
+                <p class="mini-stat__label" data-i18n="hero.panel.stats.cadence.label">Modelo de trabajo</p>
+                <p class="mini-stat__value" data-i18n="hero.panel.stats.cadence.value">Hands-on</p>
+              </article>
+              <article class="mini-stat">
+                <p class="mini-stat__label" data-i18n="hero.panel.stats.priorities.label">Frentes cubiertos</p>
+                <p class="mini-stat__value" data-i18n="hero.panel.stats.priorities.value">3 áreas</p>
+              </article>
+              <article class="mini-stat">
+                <p class="mini-stat__label" data-i18n="hero.panel.stats.owners.label">Red experta</p>
+                <p class="mini-stat__value" data-i18n="hero.panel.stats.owners.value">Senior</p>
+              </article>
+            </div>
+
+            <div class="inset-panel control-room__agenda">
+              <div class="control-room__agenda-head">
+                <strong data-i18n="hero.panel.agendaTitle">Cómo se activa el valor</strong>
+                <span class="status-pill" data-i18n="hero.panel.agendaTag">Cadencia de trabajo</span>
+              </div>
+
+              <div class="agenda-list">
+                <article class="agenda-item">
+                  <p class="agenda-item__kicker" data-i18n="hero.panel.items.margin.kicker">Estrategia</p>
+                  <h3 class="agenda-item__title" data-i18n="hero.panel.items.margin.title">Priorizar lo que sí mueve valor</h3>
+                  <p class="agenda-item__text" data-i18n="hero.panel.items.margin.text">
+                    Traducimos objetivos y trade-offs en una agenda concreta de dirección.
+                  </p>
+                </article>
+
+                <article class="agenda-item">
+                  <p class="agenda-item__kicker" data-i18n="hero.panel.items.cash.kicker">Operaciones</p>
+                  <h3 class="agenda-item__title" data-i18n="hero.panel.items.cash.title">Alinear responsables, procesos y ritmo</h3>
+                  <p class="agenda-item__text" data-i18n="hero.panel.items.cash.text">
+                    Convertimos cuellos de botella en acciones con dueño y fecha.
+                  </p>
+                </article>
+
+                <article class="agenda-item">
+                  <p class="agenda-item__kicker" data-i18n="hero.panel.items.operations.kicker">Finanzas</p>
+                  <h3 class="agenda-item__title" data-i18n="hero.panel.items.operations.title">
+                    Cuidar caja, margen y sostenibilidad
+                  </h3>
+                  <p class="agenda-item__text" data-i18n="hero.panel.items.operations.text">
+                    Instalamos visibilidad para decidir con criterio antes de reaccionar tarde.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <p class="control-room__footnote" data-i18n="hero.panel.footer">
+              Acompañamiento senior, flexible y aterrizado a la realidad PyME.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="services-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="services.eyebrow">Servicios</p>
+            <h2 class="section-title" id="services-title" data-i18n="services.title">
+              Intervenciones diseñadas para el momento exacto de la empresa
+            </h2>
+            <p class="section-copy section-copy--wide" data-i18n="services.intro">
+              No vendemos reportes decorativos. Diseñamos intervenciones concretas para que la dirección vea antes, priorice mejor y
+              ejecute con más disciplina.
+            </p>
+          </div>
+
+          <div class="services-toolbar card">
+            <div class="services-toolbar__copy">
+              <p class="services-toolbar__lead" data-i18n="services.toolbarLead">
+                Filtra por nivel de acompañamiento o busca el dolor que hoy te está frenando.
+              </p>
+              <p class="services-toolbar__meta" id="services-count"></p>
+            </div>
+
+            <div class="services-toolbar__controls">
+              <div class="filter-group" id="plan-filters" aria-label="Service filters"></div>
+
+              <label class="search-field" for="service-search">
+                <span class="search-field__icon" aria-hidden="true">⌕</span>
+                <input
+                  id="service-search"
+                  class="search-field__input"
+                  type="search"
+                  autocomplete="off"
+                  data-i18n-placeholder="services.searchPlaceholder"
+                  data-i18n-aria-label="services.searchLabel"
+                />
+              </label>
+            </div>
+          </div>
+
+          <div class="services-grid" id="services-grid"></div>
+
+          <div class="empty-state card" id="services-empty" hidden>
+            <h3 class="empty-state__title" data-i18n="services.emptyTitle">No encontramos servicios con esos criterios</h3>
+            <p class="empty-state__text" data-i18n="services.emptyText">
+              Ajusta el plan o cambia la búsqueda para ver otras opciones.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="demo" aria-labelledby="demo-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="demo.eyebrow">Demo</p>
+            <h2 class="section-title" id="demo-title" data-i18n="demo.title">Mira cómo la información se convierte en decisiones</h2>
+            <p class="section-copy section-copy--wide" data-i18n="demo.intro">
+              Este demo muestra el recorrido completo: dato, lectura ejecutiva, prioridad, responsable y seguimiento.
+            </p>
+          </div>
+
+          <div class="demo-grid" id="demo-grid"></div>
+        </div>
+      </section>
+
+      <section class="section" id="team" aria-labelledby="team-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="team.eyebrow">Equipo</p>
+            <h2 class="section-title" id="team-title" data-i18n="team.title">Conoce al equipo</h2>
+            <p class="section-copy section-copy--wide" data-i18n="team.intro">
+              VirtualBoard reúne perfiles que normalmente las empresas contratan por separado: dirección financiera, operación,
+              inteligencia comercial y estructura de seguimiento.
+            </p>
+          </div>
+
+          <div class="team-grid" id="team-grid"></div>
+        </div>
+      </section>
+
+      <section class="section section--soft" id="chatbot" aria-labelledby="chatbot-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="chatbot.eyebrow">Asistente</p>
+            <h2 class="section-title" id="chatbot-title" data-i18n="chatbot.title">Conversa con un asistente Virtual Board</h2>
+            <p class="section-copy section-copy--wide" data-i18n="chatbot.intro">
+              Haz una pregunta breve sobre estrategia, operaciones o finanzas y recibe una respuesta inicial en el momento.
+            </p>
+          </div>
+
+          <div class="chatbot-shell card">
+            <div class="chatbot-shell__meta inset-panel">
+              <p class="chatbot-shell__kicker" data-i18n="chatbot.meta.label">Canal directo</p>
+              <p class="chatbot-shell__text" data-i18n="chatbot.meta.text">
+                Úsalo para plantear un reto, pedir una recomendación inicial o preparar la conversación con el equipo.
+              </p>
+            </div>
+
+            <div
+              class="chatbot-transcript inset-panel"
+              id="chatbot-transcript"
+              aria-live="polite"
+              aria-label="Conversación con el asistente"
+              data-i18n-aria-label="chatbot.transcriptLabel"
+            ></div>
+
+            <form class="chatbot-composer" id="chatbot-form">
+              <label class="form-field" for="chatbot-input">
+                <span class="form-field__label" data-i18n="chatbot.form.label">Tu mensaje</span>
+                <textarea
+                  class="form-field__input form-field__input--chat"
+                  id="chatbot-input"
+                  name="message"
+                  rows="3"
+                  required
+                  data-i18n-placeholder="chatbot.form.placeholder"
+                  data-i18n-aria-label="chatbot.form.ariaLabel"
+                ></textarea>
+              </label>
+
+              <div class="chatbot-composer__footer">
+                <p class="chatbot-status" id="chatbot-status" aria-live="polite"></p>
+                <div class="chatbot-composer__actions">
+                  <button
+                    class="button button--secondary"
+                    id="chatbot-reset"
+                    type="button"
+                    data-i18n="chatbot.form.resetConversation"
+                  >
+                    Reiniciar conversación
+                  </button>
+                  <button class="button button--primary" id="chatbot-submit" type="submit" data-i18n="chatbot.form.submit">
+                    Enviar
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--contact" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="contact.eyebrow">Contacto</p>
+            <h2 class="section-title" id="contact-title" data-i18n="contact.title">
+              Conversemos si tu empresa ya necesita más dirección y menos improvisación
+            </h2>
+            <p class="section-copy section-copy--wide" data-i18n="contact.intro">
+              Trabajamos mejor con empresas en crecimiento que valoran claridad, cadencia y capacidad real de ejecución.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <article class="contact-card card">
+              <div class="contact-card__block">
+                <p class="contact-card__label" data-i18n="contact.emailLabel">Correo directo</p>
+                <a class="contact-card__email" href="mailto:hola@virtualboard.mx">hola@virtualboard.mx</a>
+              </div>
+
+              <div class="contact-card__block inset-panel">
+                <h3 class="contact-card__title" data-i18n="contact.expectTitle">Qué puedes esperar</h3>
+                <p class="contact-card__text" data-i18n="contact.expectText">
+                  Una conversación enfocada en prioridades de negocio, no una presentación genérica de servicios.
+                </p>
+              </div>
+
+              <div class="contact-card__block">
+                <h3 class="contact-card__title" data-i18n="contact.fitTitle">Cuándo tiene sentido hablar</h3>
+                <ul class="fit-list" id="fit-list"></ul>
+              </div>
+            </article>
+
+            <form class="contact-form card" id="contact-form">
+              <div class="form-field">
+                <label class="form-field__label" for="contact-name" data-i18n="contact.form.name">Nombre</label>
+                <input
+                  class="form-field__input"
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  required
+                  data-i18n-placeholder="contact.form.namePlaceholder"
+                />
+              </div>
+
+              <div class="form-field">
+                <label class="form-field__label" for="contact-email" data-i18n="contact.form.email">Correo empresarial</label>
+                <input
+                  class="form-field__input"
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  required
+                  data-i18n-placeholder="contact.form.emailPlaceholder"
+                />
+              </div>
+
+              <div class="form-field">
+                <label class="form-field__label" for="contact-message" data-i18n="contact.form.message">Mensaje</label>
+                <textarea
+                  class="form-field__input form-field__input--textarea"
+                  id="contact-message"
+                  name="message"
+                  rows="6"
+                  required
+                  data-i18n-placeholder="contact.form.messagePlaceholder"
+                ></textarea>
+              </div>
+
+              <button class="button button--primary button--full" type="submit" data-i18n="contact.form.submit">Enviar mensaje</button>
+              <p class="form-note" data-i18n="contact.form.note">También puedes escribir directamente a hola@virtualboard.mx.</p>
+              <p class="form-status" id="form-status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <div class="site-footer__brand">
+          <a class="brand brand--footer" href="#top" data-scroll aria-label="VirtualBoard">
+            <span class="brand__mark" aria-hidden="true">VB</span>
+            <span class="brand__text">VirtualBoard</span>
+          </a>
+          <p class="site-footer__summary" data-i18n="footer.summary">
+            Dirección externa, visibilidad operativa y decisiones con criterio para empresas que necesitan crecer con control.
+          </p>
+        </div>
+
+        <nav class="site-footer__links" aria-label="Footer links">
+          <a href="#services" data-scroll data-i18n="nav.services">Servicios</a>
+          <a href="#demo" data-scroll data-i18n="nav.demo">Demo</a>
+          <a href="#team" data-scroll data-i18n="nav.team">Equipo</a>
+          <a href="#contact" data-scroll data-i18n="nav.contact">Contacto</a>
+        </nav>
+
+        <div class="site-footer__meta">
+          <a class="site-footer__email" href="mailto:hola@virtualboard.mx">hola@virtualboard.mx</a>
+          <p class="site-footer__copy" id="footer-copy"></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
